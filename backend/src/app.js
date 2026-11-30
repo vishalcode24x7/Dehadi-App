@@ -10,6 +10,7 @@ const { paymentService, khorakiService } = require('./services/money.service')
 const summaryRoutes = require('./routes/summary.routes')
 const workerSummaryRoutes = require('./routes/workerSummary.routes')
 const khorakiGroupRoutes = require('./routes/khorakiGroup.routes')
+const sitesRoutes = require('./routes/sites.routes')
 const errorHandler = require('./middlewares/errorHandler')
 
 const app = express()
@@ -33,6 +34,7 @@ app.use('/api/khoraki', createMoneyRoutes(khorakiService))
 app.use('/api/summary', summaryRoutes)
 app.use('/api/me', workerSummaryRoutes)
 app.use('/api/khoraki/groups', khorakiGroupRoutes)
+app.use('/api/sites', sitesRoutes)
 
 app.use((req, res) => {
   res.status(404).json({ success: false, message: 'Not found' })

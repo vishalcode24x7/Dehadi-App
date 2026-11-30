@@ -37,7 +37,7 @@ function Login() {
           onClick={() => setRole('contractor')}
           className={`min-h-11 rounded-lg border px-3 text-sm ${role === 'contractor' ? 'border-slate-900 bg-slate-900 text-white' : 'border-slate-300 bg-white'}`}
         >
-          {t('auth.owner')}
+          {t('auth.contractor')}
         </button>
         <button
           type="button"

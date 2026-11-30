@@ -16,6 +16,8 @@ import Attendance from '../pages/contractor/Attendance'
 import Payments from '../pages/contractor/Payments'
 import Khoraki from '../pages/contractor/Khoraki'
 import WorkerDetail from '../pages/contractor/WorkerDetail'
+import Sites from '../pages/contractor/Sites'
+import SiteDetail from '../pages/contractor/SiteDetail'
 import WorkerAttendance from '../pages/worker/WorkerAttendance'
 import WorkerPaise from '../pages/worker/WorkerPaise'
 import WorkerKhoraki from '../pages/worker/WorkerKhoraki'
@@ -67,6 +69,8 @@ function AppRoutes() {
             <Route path="/contractor/payments" element={<Payments />} />
             <Route path="/contractor/khoraki" element={<Khoraki />} />
             <Route path="/contractor/workers/:id" element={<WorkerDetail />} />
+            <Route path="/contractor/sites" element={<Sites />} />
+            <Route path="/contractor/sites/:id" element={<SiteDetail />} />
           </Route>
           <Route element={<RoleRoute role="worker" />}>
             <Route path="/worker" element={<WorkerDashboard />} />
